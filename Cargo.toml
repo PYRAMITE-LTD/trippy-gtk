@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = ["crates/protocol", "crates/helper", "crates/app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+trippy-gtk-protocol = { path = "crates/protocol" }
+# The tracing engine comes from the sibling trippy checkout: the route lines need
+# `Hop::last_addr`, which is not in a published release.
+trippy-core = { path = "../trippy/crates/trippy-core" }
+trippy-dns = { path = "../trippy/crates/trippy-dns" }
+trippy-privilege = { path = "../trippy/crates/trippy-privilege" }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+lto = "thin"

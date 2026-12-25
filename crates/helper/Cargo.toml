@@ -1,0 +1,13 @@
+[package]
+name = "trippy-gtk-helper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+trippy-gtk-protocol.workspace = true
+trippy-core.workspace = true
+trippy-privilege.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,9 @@
+trippy-gtk
+
+Based on Trippy (https://github.com/fujiapple852/trippy), licensed under the Apache License 2.0.
+`crates/app/src/geoip.rs` was copied from `trippy-tui` and modified: it has other tests, and a
+method to tell whether a database is set. The text formats, config options and map semantics follow
+`trippy-tui`.
+
+The map in `crates/app/assets` is made with Natural Earth (https://www.naturalearthdata.com), which
+is in the public domain.

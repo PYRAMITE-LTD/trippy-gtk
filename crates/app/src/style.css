@@ -1,0 +1,76 @@
+.toolbar {
+    padding: 8px 10px;
+}
+
+.banner {
+    padding: 8px 12px;
+    background-color: alpha(#dc3c3d, 0.16);
+    border-top: 1px solid alpha(#dc3c3d, 0.5);
+    border-bottom: 1px solid alpha(#dc3c3d, 0.5);
+}
+
+.heading {
+    font-weight: bold;
+}
+
+.hops cell {
+    padding: 3px 8px;
+}
+
+.numeric {
+    font-feature-settings: "tnum";
+}
+
+.key {
+    padding: 1px 8px;
+    border-radius: 4px;
+    border: 1px solid alpha(currentColor, 0.3);
+    background-color: alpha(currentColor, 0.08);
+    font-family: monospace;
+}
+
+.tab-close {
+    padding: 0;
+    min-width: 20px;
+    min-height: 20px;
+}
+
+/* The map is always dark, regardless of the theme. */
+.map {
+    background-color: #060a13;
+}
+
+.map-panel {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(140, 185, 220, 0.28);
+    background-color: rgba(9, 16, 28, 0.82);
+    color: #e6f0f8;
+}
+
+.map-legend-title {
+    font-weight: bold;
+}
+
+.map-controls button {
+    border: 1px solid rgba(140, 185, 220, 0.28);
+    background-image: none;
+    background-color: rgba(9, 16, 28, 0.82);
+    color: #e6f0f8;
+    box-shadow: none;
+}
+
+.map-controls button:hover {
+    background-color: rgba(38, 60, 88, 0.95);
+}
+
+.map-controls button:checked {
+    background-color: rgba(38, 92, 150, 0.95);
+}
+
+/* Colors as in the status column of trippy. */
+.status-ok { color: #0aac23; }
+.status-target-loss { color: #d9980a; }
+.status-target-down { color: #dc3c3d; }
+.status-hop-loss { color: #338ced; }
+.status-hop-silent { color: #9a6a45; }

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Trippy
+GenericName=Network Route Tracer
+Comment=Trace the route to a host and show it on a world map
+Exec=trippy-gtk
+Icon=io.github.trippy_gtk.TrippyGtk
+Categories=Network;System;Monitor;GTK;
+Keywords=traceroute;ping;mtr;network;latency;geoip;
+StartupNotify=true
